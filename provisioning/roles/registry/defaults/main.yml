@@ -1,0 +1,4 @@
+certbot_email: mail@safety-docs.ru
+certbot_enabled: false
+certbot_hosts:
+  - registry.safety-docs.ru
