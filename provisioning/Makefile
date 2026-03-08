@@ -1,8 +1,8 @@
 server:
-	ansible-playbook -i server.yml hosts.yml
+	ansible-playbook  server.yml -i hosts.yml
 
 authorize:
-	ansible-playbook -i authorize.yml hosts.yml
+	ansible-playbook authorize.yml -i hosts.yml
 
 upgrade:
-	ansible-playbook -i upgrade.yml hosts.yml
+	ansible-playbook upgrade.yml -i hosts.yml

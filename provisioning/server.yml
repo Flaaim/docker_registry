@@ -1,8 +1,8 @@
 ---
--   name: Set Up
-    hosts: all
-    remote_user: root
-    roles:
-      - docker
-      - certbot
-      - registry
+- name: Set Up
+  hosts: all
+  remote_user: root
+  roles:
+    - docker
+    - certbot
+    - registry
